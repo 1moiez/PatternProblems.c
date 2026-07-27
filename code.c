@@ -78,6 +78,8 @@ int main()
 // Problem no 4 :
 // Inverted Right angle triangle
 // Code :
+#include<stdio.h>
+int main()
 {
     int col;
     int rows ;
@@ -321,3 +323,4 @@ int main()
     }
 
     return 0;
+}
